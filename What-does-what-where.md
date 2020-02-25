@@ -1,11 +1,11 @@
-#Core server
+# Core server
 
-#IOT
+# IOT
 
 
-#Skills
+# Skills
 
-#Personality
+# Personality
 
 # NLP (natural language processing)
 
