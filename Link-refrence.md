@@ -20,5 +20,24 @@ Note: deprecated pages will not be listed because they should not be used.
 
 - /remindergapi/ get a reminder in the standard ara api format
 
+- /reminderd/ delete a reminder
+
+- /remindere/ edit a reminder
+
+## news 
+
+- /news/us us news
+
+- /news/tech tech news in English
+
+- /news/money stocks news in English
+
+- /news/mex Mexican news
+
+- /news/de German news
+
+- /news/uk United kingdom news
+
+
 
 # this list is not complete!!
