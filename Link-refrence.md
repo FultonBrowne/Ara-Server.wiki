@@ -38,6 +38,31 @@ Note: deprecated pages will not be listed because they should not be used.
 
 - /news/uk United kingdom news
 
+## skills 
 
+- /hi/ ara says hi :)
 
-# this list is not complete!!
+- /time/ set a timer
+
+- /person/ ask ara questions
+
+- /weath/ get the weather
+
+- /yelpclient/ get stores near you
+
+## IOT 
+
+not adding this now, the system may be replaced
+
+## user skills
+
+- /user/ get all skills
+
+- /user1/ get one skill
+
+- /del/ delete skill
+
+- /newdoc/ new skill
+
+- /updateuserdata/ update a skill
+
