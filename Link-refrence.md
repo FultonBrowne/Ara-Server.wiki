@@ -52,7 +52,7 @@ Note: deprecated pages will not be listed because they should not be used.
 
 ## IOT 
 
-not adding this now, the system may be replaced
+- /getha/ get a users home assistant data
 
 ## user skills
 
