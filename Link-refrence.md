@@ -48,6 +48,8 @@ Note: deprecated pages will not be listed because they should not be used.
 
 - /weath/ get the weather
 
+- /openapp/ open an app with ara
+
 - /yelpclient/ get stores near you
 
 ## IOT 
